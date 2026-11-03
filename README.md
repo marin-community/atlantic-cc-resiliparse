@@ -1,3 +1,9 @@
+![Atlantic-CC: a 17.1T token model-based processing of the Common Crawl](.github/assets/atlantic-cc-header.png)
+
+> This is the resiliparse-rs extractor that built [Atlantic-CC](https://github.com/marin-community/atlantic-cc).
+> Production used commit `850891b` (tag [`atlantic-cc-v1.0`](https://github.com/marin-community/atlantic-cc-resiliparse/tree/atlantic-cc-v1.0));
+> the Atlantic-CC repository documents how to build and verify it.
+
 # ChatNoir Resiliparse
 
 [![Build Packages](https://github.com/chatnoir-eu/chatnoir-resiliparse/actions/workflows/build-packages.yml/badge.svg)](https://github.com/chatnoir-eu/chatnoir-resiliparse/actions/workflows/build-packages.yml)
