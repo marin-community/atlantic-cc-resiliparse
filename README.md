@@ -1,8 +1,9 @@
 ![Atlantic-CC: a 17.1T token model-based processing of the Common Crawl](.github/assets/atlantic-cc-header.png)
 
 > This is the resiliparse-rs extractor that built [Atlantic-CC](https://github.com/marin-community/atlantic-cc).
-> Production used commit `850891b` (tag [`atlantic-cc-v1.0`](https://github.com/marin-community/atlantic-cc-resiliparse/tree/atlantic-cc-v1.0));
-> the Atlantic-CC repository documents how to build and verify it.
+> Production used commit `850891b` (tag [`atlantic-cc-v1.0`](https://github.com/marin-community/atlantic-cc-resiliparse/tree/atlantic-cc-v1.0)),
+> and the Atlantic-CC repository documents how to build and verify it. If you use this extractor, please cite
+> [our paper](https://arxiv.org/abs/2612.02061) ([BibTeX](#cite-us)) as well as Resiliparse.
 
 # ChatNoir Resiliparse
 
@@ -175,6 +176,20 @@ the [build documentation](https://resiliparse.chatnoir.eu/en/stable/man/installa
 - [FastWARC](fastwarc-py/README.md)
 
 ## Cite Us
+
+If you use this fork's Rust extractor or Atlantic-CC, please cite our paper:
+
+```bibtex
+@misc{ryan2026generative,
+  title         = {Generative Curation Yields Bigger and Better Data for Pretraining LLMs},
+  author        = {Ryan, Michael J. and Held, William and Kotha, Suhas and Choi, Yejin and Yang, Diyi and Liang, Percy},
+  year          = {2026},
+  eprint        = {2612.02061},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.02061}
+}
+```
 
 Resiliparse is part of the [ChatNoir](https://chatnoir.eu/) web analytics toolkit. If you use ChatNoir or any of its
 tools for a publication, you can make us happy by citing
